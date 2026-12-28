@@ -111,6 +111,7 @@ function ecran(titre,retour){
 }
 function accueil(){
  const g=ecran("<h1>🌞 Bowal Education</h1><h2>Que veux-tu apprendre ?</h2>");
+ app.insertAdjacentHTML("beforeend",'<p><small>Conçu par Abdoul Karim Bah<br><a style="color:inherit" href="mailto:abdoulkarimb358@gmail.com">abdoulkarimb358@gmail.com</a></small></p>');
  for(const n in T)g.append(bouton(`<span class="img">${T[n][0]}</span>${n}`,()=>lecon(n)));
 }
 function lecon(n){
